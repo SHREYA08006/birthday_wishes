@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* PAGE STYLING */
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  position: relative;
+  z-index: 2;
+}
+
+.hidden {
+  display: none;
+}
+
+.next-btn {
+  background: #ff6b6b;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  margin-top: 25px;
+  transition: 0.3s;
+}
+
+.next-btn:hover {
+  background: #ff3b3b;
+  transform: scale(1.1);
+}
+
+/* PAGE 2 */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.birthday-img {
+  width: 260px;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.birthday-img:hover {
+  transform: scale(1.05);
+}
+
+.click-hint {
+  color: #f9fdf8;;
+  font-size: 16px;
+  margin-top: 10px;
+  font-style: italic;
+  animation: pulse 2s infinite;
+}
+
+.hidden-message {
+  display: none;
+  text-align: center;
+  font-size: 18px;
+  margin-top: 15px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+  border-radius: 12px;
+  width: 300px;
+  max-height: 250px;
+  overflow-y: auto;
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* PAGE 3 */
+.gift-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.gift-box {
+  font-size: 70px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.gift-box:hover {
+  transform: scale(1.2);
+}
+
+#finalText {
+  font-size: 28px;
+  margin-top: 20px;
+  color: #f9fdf8;
+  text-shadow: 2px 2px 5px #000;
+}
+
+#byeText {
+  font-size: 22px;
+  color: #00e676;
+  margin-top: 10px;
+}
+
+/* Confetti Animation */
+.confetti {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  background: randomColor();
+  top: -10px;
+  animation: fall 3s linear infinite;
+  z-index: 10;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* FLOATING HEARTS */
+#hearts-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.heart {
+  position: absolute;
+  color: rgba(255, 105, 180, 0.8);
+  font-size: 20px;
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(100vh) scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-10vh) scale(1.2);
+    opacity: 0;
+  }
+}

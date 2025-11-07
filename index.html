@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Cool Dude 😎</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating hearts (background layer) -->
+  <div id="hearts-container"></div>
+
+  <!-- PAGE 1 -->
+  <div class="page" id="page1">
+    <h1>🎉 Happy Birthday Cool Dude 😎 🎉</h1>
+    <button class="next-btn" onclick="nextPage(1)">Next ➡️</button>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page hidden" id="page2">
+    <div class="card">
+      <img
+        src="https://i.pinimg.com/474x/9b/77/8f/9b778fabc6b7cf7d807352328de2ee1b.jpg"
+        alt="Birthday Card"
+        class="birthday-img"
+        onclick="revealMessage()"
+        onerror="this.style.display='none'; alert('⚠️ Image not found!')"
+      >
+      <p class="click-hint">📸 Click on the photo to view the message 💌</p>
+
+      <div class="hidden-message" id="message">
+        💖💖💖💖💖💖  
+        On your special day, I just want you to know how truly amazing you are.  
+        You’ve always been my biggest support, my guide, and my constant source of strength.  
+        Your smile lights up even the dullest days, and your laughter fills the whole house with happiness.  
+        May this year bring you endless joy, success, and peace — because that’s exactly what someone as wonderful as you deserves.  
+
+        Happy Birthday, Bhai! You’re truly one of a kind. 💖💖💖💖💖💖
+      </div>
+    </div>
+    <button class="next-btn" onclick="nextPage(2)">Next ➡️</button>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="page hidden" id="page3">
+    <div class="gift-container">
+      <div class="gift-box" onclick="openGift()">🎁</div>
+      <p class="click-hint">Click to see 🎉</p>
+      <h1 id="finalText" class="hidden">🎊 Happy Birthday Batti Bakasur 🎊</h1>
+      <p id="byeText" class="hidden">👋 Bye Bye!</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
